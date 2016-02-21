@@ -1,1 +1,1 @@
-Welcome to the UBXProto wiki!
+Project home page [http://semlanik.org/ubxproto/](http://semlanik.org/ubxproto/)
